@@ -2,8 +2,15 @@
 
 ## Summary
 
-I am currently active duty in the United States Marine Corps transitioning out of the military in November 2022. During my time in the Marine Corps, I served as a Spanish Cryptologic linguist, and as a Multi-Disciplined Language Analyst for the National Security Agency. During my time I have accumulated over 5 years of experience in conducting in-depth analysis and interpretation of real-time intelligence, transcribing and translating intelligence supporting the global war on terrorism and to counteract transnational crime organizations, research and development of targets via multiple combined-intelligence databases and resources, and working in both single-effort and team-oriented settings contributing to detailed reports on the capabilities, training, and procedures of targets and objectives of national interest. My goal is to take the skillsets and knowledge I have learned throughout my military career, and pair it with my motivation and passion for learning to step into a new career field in cybersecurity, picking up new skills and opening new opportunities for myself in the future. 
+Goal driven, focused, and determined to further my cyber security knowledge and skillset. Accustomed to and comfortable with collaborative efforts, complex problem solving, trouble shooting and time management with a strong desire and motivation to continue to learn and evolve into the best version of myself. Seeking a position to further personal and professional growth in a complex and challenging career field.
 
-## Marine Corps Career
+## Experience
 
-khyjfdgt 
+### CMS CyberVets Program Participant (May 2022-Current)
+
+Performing and learning project-based cybersecurity tasks such as network forensics, reverse engineering, network operations, web exploitation, Linux exploitation, Windows exploitation, reverse engineering Linux arm, i386, amd64, and aarch64, disk forensics, android exploitation, defensive hunting, implant development, and malware repurposing. Working towards several different certifications such as Security +, Network +, GSEC, and Certified Ethical Hacking.
+
+###
+
+
+
