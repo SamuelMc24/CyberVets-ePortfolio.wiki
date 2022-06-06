@@ -41,11 +41,10 @@ Joint Service Achievement Medal | National Security Agency, May 2022
 
 ## Contact Information
 
-5509 Heatherwood road 
-Halethorpe, MD, 21227 
-(513) 288-0613 
-Samuelmc1024@gmail.com
-https://www.linkedin.com/in/samuel-mclaughlin-45680b23a
+* 5509 Heatherwood road, Halethorpe, MD, 21227 
+* (513) 288-0613 
+* Samuelmc1024@gmail.com
+* https://www.linkedin.com/in/samuel-mclaughlin-45680b23a
 
 
 
