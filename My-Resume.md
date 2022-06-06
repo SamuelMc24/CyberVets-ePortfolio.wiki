@@ -17,22 +17,25 @@ Case number (RES-2021-10382)
 
 ## Education and Training
 
-2017/2018- USMC Recruit Training
-2018- Marine Corps Combat Training
-2018- Leading Marines Leadership Training
-2018/2019- AA Spanish Defense Language Institute Foreign Language Center, CA
-2019- Tactical Signals Intelligence Operators Course
-2019- Spanish Language Voice Signal Processing Course  
+* 2017/2018- USMC Recruit Training
+* 2018- Marine Corps Combat Training
+* 2018- Leading Marines Leadership Training
+* 2018/2019- AA Spanish Defense Language Institute Foreign Language Center, CA
+* 2019- Tactical Signals Intelligence Operators Course
+* 2019- Spanish Language Voice Signal Processing Course  
 
 ## Skills
 
-    • Creativity 
-    • Leadership 
-    • Organization 
-    • Problem solving
-    • Teamwork
+* Creativity 
+* Leadership 
+* Organization 
+* Problem solving
+* Teamwork
+* Determined
+* Hardworking
 
-##Awards and Recognition
+
+## Awards and Recognition
 
 Joint Service Achievement Medal | National Security Agency, May 2022
 
