@@ -13,7 +13,9 @@ Performing and learning project-based cybersecurity tasks such as network forens
 ### Cryptologic Language Analyst, National Security Agency through the Marine Corps (November 2017-May 2022)
 
 Conducted in-depth analysis and interpretation of real-time intelligence. I transcribed and translated intelligence to support the global war on terrorism and counteract transnational crime organizations. I would research and develop targets via multiple combined-intelligence databases and resources. I assisted with training and mentorship of new oncoming personnel. Worked in both single-effort and team-oriented settings contributing to detailed reports on the capabilities, training, and procedures of targets and objectives of national interest. I ensured compliance against mandated legal requirements for EO12333, FAA 702, and Title 1 Authorities.
+
 Along with all this great experience, I also maintain a TS/SCI clearance with an active polygraph.
+
 Case number (RES-2021-10382)
 
 ## Education and Training
